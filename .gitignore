@@ -1,4 +1,12 @@
-# Python bytecode and test/lint caches (python3, unittest, pytest, mypy, ruff)
+# Node (no runtime dependencies; present if one ever lands)
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python bytecode (development only — `python3 -m http.server` serves the static site)
 __pycache__/
 *.py[cod]
 *$py.class

@@ -4,10 +4,11 @@ Focal — licensing and attribution notice
 Copyright (c) 2026 ptaylor
 
 1. Code and original documentation
-   focal.py, test_focal.py, install.sh, README.md and AGENTS.md are licensed
-   under the MIT License; see LICENSE.
+   index.html, js/engine.js, js/app.js, sw.js, manifest.webmanifest,
+   test/*.js, tools/make-icons.sh, publish.sh, package.json, README.md and
+   AGENTS.md are licensed under the MIT License; see LICENSE.
 
-2. Rule catalogue (the RULES list in focal.py)
+2. Rule catalogue (the RULES list in js/engine.js)
    The English rule summaries adapt facts, organisation and examples from:
 
    - "Irish orthography", Wikipedia,
@@ -34,13 +35,16 @@ Copyright (c) 2026 ptaylor
 
 4. Audio
    Speech audio is synthesised on demand by ABAIR (Trinity College Dublin)
-   and is not part of this repository. Focal requests clips only when the
-   user presses Play and caches them in memory only; it claims no rights in
-   the audio. The ABAIR website carries a copyright notice and links to its
-   Terms of Service; review them (and contact ABAIR where appropriate) before
-   public deployment, bulk synthesis or redistribution. Focal is not
-   affiliated with or endorsed by ABAIR.
+   and is not part of this repository. Focal's static page requests a clip
+   directly from synthesis.abair.ie only when the user presses Play, decodes
+   it in the browser, and keeps it in memory for the current page session
+   only; the service worker never caches it. Focal claims no rights in the
+   audio. The ABAIR website carries a copyright notice and links to its Terms
+   of Service; review them (and contact ABAIR where appropriate) before public
+   deployment, bulk synthesis or redistribution. Focal is not affiliated with
+   or endorsed by ABAIR.
 
 5. Third-party assets
    No third-party code, fonts, images or icons are bundled. The frontend uses
-   system fonts and hand-written SVG.
+   system fonts and hand-written SVG. The PWA icons are generated from those
+   SVGs by tools/make-icons.sh using ImageMagick.
