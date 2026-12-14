@@ -6,7 +6,7 @@
 //
 // A service worker only runs over HTTPS or localhost — see README.md.
 
-const VERSION = "v0.0";
+const VERSION = "v0.1";
 const SHELL_CACHE = `focal-shell-${VERSION}`;
 
 const SHELL_URLS = [
