@@ -1,0 +1,46 @@
+Focal — licensing and attribution notice
+========================================
+
+Copyright (c) 2026 ptaylor
+
+1. Code and original documentation
+   focal.py, test_focal.py, install.sh, README.md and AGENTS.md are licensed
+   under the MIT License; see LICENSE.
+
+2. Rule catalogue (the RULES list in focal.py)
+   The English rule summaries adapt facts, organisation and examples from:
+
+   - "Irish orthography", Wikipedia,
+     https://en.wikipedia.org/wiki/Irish_orthography
+   - "Irish phonology", Wikipedia,
+     https://en.wikipedia.org/wiki/Irish_phonology
+
+   Wikipedia text is licensed under the Creative Commons
+   Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0),
+   https://creativecommons.org/licenses/by-sa/4.0/, and the GNU Free
+   Documentation License. To the extent the rule summaries are adaptations of
+   Wikipedia text, they are made available under CC BY-SA 4.0.
+
+   Changes: the source material has been condensed, rewritten for learners,
+   reorganised into engine rules, and supplemented with dialect notes,
+   examples and additional explanations. Attribution: Wikipedia contributors.
+
+   Individual example words and their IPA transcriptions are short factual
+   items and are not claimed as original expression.
+
+3. Reference-only sources (not reproduced)
+   - Foras na Gaeilge, Foclóir Póca Pronunciation Guide.
+   - The Christian Brothers, Aids to the Pronunciation of Irish.
+
+4. Audio
+   Speech audio is synthesised on demand by ABAIR (Trinity College Dublin)
+   and is not part of this repository. Focal requests clips only when the
+   user presses Play and caches them in memory only; it claims no rights in
+   the audio. The ABAIR website carries a copyright notice and links to its
+   Terms of Service; review them (and contact ABAIR where appropriate) before
+   public deployment, bulk synthesis or redistribution. Focal is not
+   affiliated with or endorsed by ABAIR.
+
+5. Third-party assets
+   No third-party code, fonts, images or icons are bundled. The frontend uses
+   system fonts and hand-written SVG.

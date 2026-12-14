@@ -1,0 +1,41 @@
+# Python bytecode and test/lint caches (python3, unittest, pytest, mypy, ruff)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and build output (venv, pip, setuptools)
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local state, logs and secrets — never commit these
+.env
+*.env
+.env.local
+*.log
+*.pid
+
+# Downloaded or synthesised media (Focal caches audio in memory only; keep it out of git)
+*.wav
+*.mp3
+*.m4a
+
+# OS metadata (macOS)
+.DS_Store
+._*
+
+# Editor metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
